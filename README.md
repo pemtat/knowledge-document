@@ -15,8 +15,9 @@
 
 ### 📂 02. รายละเอียดสายงาน (Job Descriptions)
 เจาะลึกบทบาทหน้าที่ กิจวัตรประจำวัน (Daily/Weekly/Monthly) และตัวชี้วัดผลงาน (KPIs)
-*   [🎯 บทบาทหน้าที่ ผู้ประสานงานขาย (Sales Coordinator JD)](./02-Job-Descriptions/Sales-Coordinator-JD.md)
-*   [🏢 บทบาทหน้าที่ เจ้าหน้าที่ธุรการ (Admin Officer JD)](./02-Job-Descriptions/Admin-Officer-JD.md)
+*   [🎯 บทบาทหน้าที่ ผู้ประสานงานขาย (Sales Coordinator JD)](./02-Job-Descriptions/Sales-Coordinator-JD.md) - *สายคุยกับลูกค้า*
+*   [💻 บทบาทหน้าที่ ธุรการขาย (Sales Admin JD)](./02-Job-Descriptions/Sales-Admin-JD.md) - *สายคุมระบบ/ตัวเลข*
+*   [🏢 บทบาทหน้าที่ เจ้าหน้าที่ธุรการ (Admin Officer JD)](./02-Job-Descriptions/Admin-Officer-JD.md) - *สายคุมออฟฟิศ*
 
 ### 📂 03. ขั้นตอนการทำงานมาตรฐาน (Work Procedures - SOPs)
 คู่มือการปฏิบัติงานทีละขั้นตอน (Step-by-step) เพื่อให้การทำงานเป็นมาตรฐานเดียวกันและลดข้อผิดพลาด
@@ -48,11 +49,12 @@
 ### 📂 06. เอกสารฝึกอบรมและการปฐมนิเทศ (Training & Onboarding)
 โฟลเดอร์สำหรับใช้พัฒนาบุคลากร และใช้เป็นเช็คลิสต์สำหรับรับพนักงานใหม่เข้าทำงาน
 *   [🚀 แผนการปฐมนิเทศพนักงานใหม่ (New Employee Onboarding Checklist)](./06-Training/New-Employee-Onboarding-Checklist.md) - *เช็คลิสต์สิ่งที่ต้องสอนตั้งแต่วันแรกถึงวันผ่านโปร*
+*   [📖 รวมคำศัพท์ที่ควรรู้ (Business Glossary Terms)](./06-Training/Business-Glossary-Terms.md) - *คำศัพท์เฉพาะสาย Sales, Admin และตัวย่อเอกสาร (Must Read!)*
 *   [🧠 คอร์สฝึกอบรม Soft Skills (Soft Skills Training)](./06-Training/Soft-Skills-Training.md) - *การสื่อสาร, การรับมือลูกค้าโมโห (H.E.A.R.T), และการจัดลำดับความสำคัญงาน*
 
 ---
 
 💡 **คำแนะนำในการใช้งาน:**
-1. **สำหรับพนักงานใหม่ (Onboarding):** แนะนำให้อ่านจากหมวด `01` นโยบายบริษัท และให้ทำตามเช็คลิสต์ใน `06` 
+1. **สำหรับพนักงานใหม่ (Onboarding):** แนะนำให้เริ่มอ่านจากหมวด `01`, `02` และเปิดดู **"คำศัพท์ที่ควรรู้"** ในหมวด `06` เป็นอันดับแรก
 2. **การนำฟอร์มไปใช้:** ไปที่หมวด `04` คุณสามารถก๊อปปี้ตารางไปวางใน Microsoft Word หรือ Excel ของคุณได้ทันที
 3. **การค้นหาอย่างรวดเร็ว:** หากจำไม่ได้ว่าไฟล์อยู่ที่ไหน ให้เริ่มหาจากหน้า `README.md` (หน้านี้) เสมอ
